@@ -1,0 +1,30 @@
+.Nail{
+    background-color: rgb(48, 48, 138);
+    border: none; 
+    border-radius: 8px ;
+    width : 200px;
+    height: 60px;
+   margin-left: 650px;
+  transition: all 1s ease;
+
+    
+}
+.Nail:hover{
+     box-shadow: 8px 5px 9px 5px red ;
+      width : 250px;
+    height: 70px;
+
+}
+.oia{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: larger;
+    color: white;
+}
+.ishonma{
+    justify-content: center;
+    display: flex;
+    margin-top: 2ic;
+    font-size: x-large;
+  
+}
+
